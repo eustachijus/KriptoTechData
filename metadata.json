@@ -1,0 +1,6 @@
+{
+  "name": "KriptoSrautas",
+  "description": "Top 100 kriptovaliutų staigių kritimų skeneris, kiekybinė techninė analizė ir DI paremta teorinių atšokimų prognozė.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
